@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Codingクイック講座｜3時間で、あなたのアイデアをWEBサイトに。</title>
+    <meta name="description" content="Vibe Codingクイック講座は、自然言語でAIに指示してコードを生み出す新しい作り方。未経験でも3時間で基本のサイトを公開まで導きます。">
+    <meta name="keywords" content="Vibe Coding, 自然言語コーディング, 生成AI, 3時間講座, LP制作, GitHub Pages, Vercel">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ナビゲーション -->
+    <header class="sticky-header" id="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="#hero">Vibe Coding</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">講座概要</a>
+                <a href="#vibe-coding" class="nav-link">Vibe Codingとは</a>
+                <a href="#curriculum" class="nav-link">学習内容</a>
+                <a href="#output" class="nav-link">成果物</a>
+                <a href="#flow" class="nav-link">受講の流れ</a>
+                <a href="#pricing" class="nav-link">料金</a>
+                <a href="#faq" class="nav-link">よくある質問</a>
+                <a href="#cta" class="nav-link cta-button">今すぐ申込</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>3時間で、あなたのアイデアをWEBサイトに。</h1>
+            <p class="lead">Vibe Codingクイック講座は、自然言語でAIに指示してコードを生み出す"新しい作り方"。未経験でも3時間で基本のサイトを公開まで導きます。</p>
+            <p class="sub-copy">キーボードを叩く時間より、価値を設計する時間を。</p>
+            <div class="cta-buttons">
+                <a href="#cta" class="btn-primary">今すぐ申込</a>
+                <p class="cta-sub">席数限定・オンライン開催</p>
+            </div>
+            <a href="#about" class="secondary-link">3分でわかる講座概要へ</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>下へスクロール</span>
+            <div class="arrow-down"></div>
+        </div>
+    </section>
+
+    <!-- 3分でわかる講座概要 -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="two-column">
+                <div class="text-column">
+                    <h2>3分でわかる講座概要</h2>
+                    <p>Vibe Codingクイック講座は、AI（LLM）に自然言語で要件を伝え、HTML/CSS/JavaScriptを半自動生成させる実践プログラムです。従来の「文法から積み上げる学習」をショートカットし、「目的→要件→プロンプト→検証→改善」の流れを3時間で体験。アウトプット重視で、公開可能な1ページサイトまで到達します。</p>
+                    <a href="#curriculum" class="btn-secondary">学習内容を見る</a>
+                </div>
+                <div class="points-column">
+                    <ul class="points-list">
+                        <li><strong>所要時間：</strong>3時間（オンライン）</li>
+                        <li><strong>対象：</strong>はじめてWebを作る人／企画職・マーケ職／プロトタイピング志向の開発者</li>
+                        <li><strong>到達点：</strong>1ページサイトの公開（GitHub PagesまたはVercel）</li>
+                        <li><strong>必要スキル：</strong>タイピングとファイル操作ができればOK</li>
+                        <li><strong>使用ツール例：</strong>Cursor Composer などのLLMベースIDE</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vibe Codingとは -->
+    <section class="vibe-coding" id="vibe-coding">
+        <div class="container">
+            <h2>Vibe Codingとは</h2>
+            <p>Vibe Codingは、自然言語で意図（Vibe）を正確に伝え、AIの提案力・生成力をレバレッジしてコード・構造・コピーを素早く形にする手法です。従来のコーディングは「人が構文を覚え、ゼロから書く」のが前提でした。一方、Vibe Codingは「人が目的と制約を設計し、AIがたたき台を生成、人が検証・編集・指示を重ねる」という役割分担をとります。これにより、スピード・反復回数・試行の幅が飛躍的に向上します。</p>
+            <p class="supplement">本講座は、Vibe Codingのコア（要件定義→プロンプト→検証→改善）を短時間で習得することに集中します。</p>
+        </div>
+    </section>
+
+    <!-- 6つの課題 -->
+    <section class="challenges" id="challenges">
+        <div class="container">
+            <h2>6つの課題（学習到達要件）</h2>
+            <p class="intro">修了認定は、以下6課題のクリアで判定します。各課題はその場で自己検証でき、最終的に公開URLを提出します。</p>
+            <div class="challenge-timeline">
+                <div class="challenge-item">
+                    <div class="challenge-number">1</div>
+                    <div class="challenge-content">
+                        <h3>Vibe Codingの概念理解</h3>
+                        <p>定義と従来手法との違いを200語以内で要約し、AIに誤解なく再解釈させる。</p>
+                    </div>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-number">2</div>
+                    <div class="challenge-content">
+                        <h3>基本プロンプト作成</h3>
+                        <p>ボタン／テキストフィールドなどを生成するシンプルプロンプトを作成し、期待どおりのHTML/CSSが出力されることを検証。</p>
+                    </div>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-number">3</div>
+                    <div class="challenge-content">
+                        <h3>HTML構造構築</h3>
+                        <p>LPの骨格（ヘッダー／フッター／セクション）をAIに指示して生成。レスポンシブを確認。</p>
+                    </div>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-number">4</div>
+                    <div class="challenge-content">
+                        <h3>スタイリング適用</h3>
+                        <p>カラー・フォント・レイアウトを指定し、講座の世界観に合うCSSを適用。</p>
+                    </div>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-number">5</div>
+                    <div class="challenge-content">
+                        <h3>インタラクション追加</h3>
+                        <p>スムーズスクロール、フォーム送信など基本JS機能を指示して実装。</p>
+                    </div>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-number">6</div>
+                    <div class="challenge-content">
+                        <h3>デプロイと最適化</h3>
+                        <p>GitHub Pages or Vercelへ公開。モバイル対応・表示速度をAIの指摘に沿って微調整。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 受講後に得られること -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2>「作れない」を、「作って試せる」へ。</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">🚀</div>
+                    <h3>最短プロトタイピング</h3>
+                    <p>アイデア検証用のLPやモックを当日中に公開できるようになります。</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>AIディレクション力</h3>
+                    <p>曖昧な指示を排し、要件を正しく伝えるプロンプト設計が身につきます。</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>再現可能な型</h3>
+                    <p>目的→要件→プロンプト→検証→改善の型を、他案件にも転用可能。</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>チーム連携の速度向上</h3>
+                    <p>たたき台を即時共有でき、レビュー・改善のサイクルが速くなります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成果物イメージ -->
+    <section class="output" id="output">
+        <div class="container">
+            <div class="output-content">
+                <div class="output-image">
+                    <div class="mockup">
+                        <div class="mockup-header"></div>
+                        <div class="mockup-hero"></div>
+                        <div class="mockup-sections">
+                            <div class="mockup-section"></div>
+                            <div class="mockup-section"></div>
+                            <div class="mockup-section"></div>
+                        </div>
+                        <div class="mockup-footer"></div>
+                    </div>
+                </div>
+                <div class="output-text">
+                    <h2>最終成果：1ページサイト（公開URL付き）</h2>
+                    <p>講座内でテーマを決め、その場でAIに指示→生成→検証→公開まで実施。コピー・構成・基本デザインは提供テキストをベースに自由に編集可能です。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- カリキュラム -->
+    <section class="curriculum" id="curriculum">
+        <div class="container">
+            <h2>カリキュラム（3時間の流れ）</h2>
+            <div class="curriculum-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>時間</th>
+                            <th>内容</th>
+                            <th>目的</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>0:00–0:15</td>
+                            <td>オリエン／Vibe Codingの骨子</td>
+                            <td>流れと到達目標を共有</td>
+                        </tr>
+                        <tr>
+                            <td>0:15–0:45</td>
+                            <td>課題1・2：概念理解／基本プロンプト</td>
+                            <td>正確な意図伝達と生成検証</td>
+                        </tr>
+                        <tr>
+                            <td>0:45–1:30</td>
+                            <td>課題3：HTML骨格の生成</td>
+                            <td>LP構造の自動化</td>
+                        </tr>
+                        <tr>
+                            <td>1:30–2:00</td>
+                            <td>課題4：スタイリング適用</td>
+                            <td>世界観の反映と可読性向上</td>
+                        </tr>
+                        <tr>
+                            <td>2:00–2:30</td>
+                            <td>課題5：インタラクション追加</td>
+                            <td>体験の最適化</td>
+                        </tr>
+                        <tr>
+                            <td>2:30–3:00</td>
+                            <td>課題6：デプロイ＆最終レビュー</td>
+                            <td>公開・最終合格判定</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- プロンプト例 -->
+    <section class="prompt-examples" id="prompt-examples">
+        <div class="container">
+            <h2>AIへの指示は「目的→制約→期待出力」で伝える。</h2>
+            <div class="prompt-content">
+                <div class="prompt-item">
+                    <strong>目的：</strong>Vibe Coding講座のLPのヘッダーをHTML/CSSで作る。
+                </div>
+                <div class="prompt-item">
+                    <strong>制約：</strong>レスポンシブ／ロゴ左・ナビ右／固定ヘッダー／#ctaにスムーズスクロール。
+                </div>
+                <div class="prompt-item">
+                    <strong>期待出力：</strong>セマンティックなHTML、BEM風クラス、CSSは同一ファイルにstyleタグで。
+                </div>
+                <p class="prompt-note">講座内では、上記をベースに各自のテーマへ言い換えます。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 受講対象 -->
+    <section class="target-audience" id="target-audience">
+        <div class="container">
+            <h2>受講対象</h2>
+            <div class="audience-cards">
+                <div class="audience-card">
+                    <h3>はじめてのWeb制作</h3>
+                    <p>まずは1枚を作って公開したい。</p>
+                </div>
+                <div class="audience-card">
+                    <h3>マーケ／企画職</h3>
+                    <p>検証LPを内製化し、施策スピードを上げたい。</p>
+                </div>
+                <div class="audience-card">
+                    <h3>エンジニアの卵</h3>
+                    <p>AIと協働する開発の型を先に掴みたい。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 比較表 -->
+    <section class="comparison" id="comparison">
+        <div class="container">
+            <h2>従来学習 vs Vibe Coding</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>項目</th>
+                            <th>従来コーディング</th>
+                            <th>Vibe Coding</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>学習起点</td>
+                            <td>文法・APIから積み上げ</td>
+                            <td>目的・要件から逆算</td>
+                        </tr>
+                        <tr>
+                            <td>速度</td>
+                            <td>初期は遅い</td>
+                            <td>たたき台生成が速い</td>
+                        </tr>
+                        <tr>
+                            <td>品質担保</td>
+                            <td>人の手で都度</td>
+                            <td>人の検証＋AI再生成</td>
+                        </tr>
+                        <tr>
+                            <td>応用性</td>
+                            <td>習熟に時間</td>
+                            <td>型の転用が容易</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教材・サンプル -->
+    <section class="materials" id="materials">
+        <div class="container">
+            <h2>教材・サンプルの提供物</h2>
+            <ul class="materials-list">
+                <li>初期プロンプトテンプレート（目的／制約／期待出力）</li>
+                <li>LP雛形HTML（セクション構成済み）</li>
+                <li>チェックリスト（公開前の12項目）</li>
+                <li>よく使うJSスニペット（スムーズスクロール／フォーム送信など）</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 受講の流れ -->
+    <section class="flow" id="flow">
+        <div class="container">
+            <h2>受講の流れ（申込〜公開）</h2>
+            <div class="flow-timeline">
+                <div class="flow-item">
+                    <div class="flow-number">1</div>
+                    <div class="flow-content">
+                        <h3>申込</h3>
+                        <p>日程を選んで申込。自動返信メールで参加URLを送付。</p>
+                    </div>
+                </div>
+                <div class="flow-item">
+                    <div class="flow-number">2</div>
+                    <div class="flow-content">
+                        <h3>事前準備</h3>
+                        <p>GitHubアカウント作成、エディタのインストール方法を案内。</p>
+                    </div>
+                </div>
+                <div class="flow-item">
+                    <div class="flow-number">3</div>
+                    <div class="flow-content">
+                        <h3>当日受講（3時間）</h3>
+                        <p>講師のライブ解説＋個別サポート。</p>
+                    </div>
+                </div>
+                <div class="flow-item">
+                    <div class="flow-number">4</div>
+                    <div class="flow-content">
+                        <h3>公開</h3>
+                        <p>GitHub Pages または Vercelにデプロイ。</p>
+                    </div>
+                </div>
+                <div class="flow-item">
+                    <div class="flow-number">5</div>
+                    <div class="flow-content">
+                        <h3>修了</h3>
+                        <p>公開URL提出→講師レビュー→修了証データ送付。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金プラン -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2>料金プラン</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>スタンダード</h3>
+                    <div class="price">¥19,800<span class="tax">（税込）</span></div>
+                    <ul class="features">
+                        <li>3時間講座</li>
+                        <li>教材一式</li>
+                        <li>修了証</li>
+                        <li>録画視聴（7日間）</li>
+                    </ul>
+                    <a href="#cta" class="btn-pricing">スタンダードで申込</a>
+                </div>
+                <div class="pricing-card recommended">
+                    <div class="recommended-badge">おすすめ</div>
+                    <h3>ブースト</h3>
+                    <div class="price">¥29,800<span class="tax">（税込）</span></div>
+                    <ul class="features">
+                        <li>上記すべて</li>
+                        <li>30分の個別レビュー会（後日）</li>
+                    </ul>
+                    <a href="#cta" class="btn-pricing primary">ブーストで申込</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 受講者の声 -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>受講者の声</h2>
+            <div class="testimonial-cards">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>「当日にLPを公開。翌週の広告テストに間に合いました。要件の言語化が一番の学び。」</p>
+                        <div class="testimonial-author">
+                            <strong>マーケ担当・Sさん</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>「プロンプトの型が便利。アイデア検証が『やってみよう』に変わりました。」</p>
+                        <div class="testimonial-author">
+                            <strong>起業準備中・Kさん</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>「AIとの対話で設計思考が鍛えられた感覚。小さく作って早く直す癖がつきました。」</p>
+                        <div class="testimonial-author">
+                            <strong>新卒エンジニア・Mさん</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="participants">
+                <p>個人／スタートアップ／中小企業の企画・広報・採用チーム 等</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2>よくある質問</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>完全未経験でも参加できますか？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>はい。タイピングとファイル操作ができれば大丈夫です。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>使用するAIツールは指定されていますか？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>CursorなどのLLM搭載エディタを推奨しますが、他ツールでも参加可能です。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>公開先はどちらを使いますか？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>GitHub PagesまたはVercelを扱います。アカウント作成手順は事前メールでご案内します。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>録画は見返せますか？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>受講後7日間、限定公開URLで視聴できます。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>企業向けにカスタマイズはできますか？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>はい。人数・時間・題材に合わせて実施可能です。お問い合わせください。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 申込CTA -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <h2>3時間後、あなたのURLを手に入れよう。</h2>
+            <div class="cta-buttons">
+                <a href="#form" class="btn-primary large">ブーストで申込（¥29,800）</a>
+                <p class="cta-sub">個別レビュー付きで確実に仕上げる</p>
+                <a href="#form" class="btn-secondary large">スタンダードで申込（¥19,800）</a>
+                <p class="cta-sub">まずは基本から始める</p>
+            </div>
+            <p class="cta-note">お支払いはクレジットカードに対応。キャンセルは開催日48時間前まで可。</p>
+        </div>
+    </section>
+
+    <!-- 申込フォーム -->
+    <section class="form" id="form">
+        <div class="container">
+            <h2>申込フォーム</h2>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <label for="name">お名前 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="plan">希望プラン *</label>
+                    <select id="plan" name="plan" required>
+                        <option value="">選択してください</option>
+                        <option value="standard">スタンダード（¥19,800）</option>
+                        <option value="boost">ブースト（¥29,800）</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">希望日程 *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="theme">想定サイトのテーマ *</label>
+                    <textarea id="theme" name="theme" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="tool">利用予定のAIツール *</label>
+                    <select id="tool" name="tool" required>
+                        <option value="">選択してください</option>
+                        <option value="cursor">Cursor</option>
+                        <option value="copilot">GitHub Copilot</option>
+                        <option value="other">その他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="invoice">請求書の要否（法人向け）</label>
+                    <select id="invoice" name="invoice">
+                        <option value="no">不要</option>
+                        <option value="yes">必要</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">申込を送信</button>
+            </form>
+            <div class="form-message" id="form-message"></div>
+        </div>
+    </section>
+
+    <!-- 受講準備ガイド -->
+    <section class="preparation" id="preparation">
+        <div class="container">
+            <h2>受講準備ガイド</h2>
+            <div class="preparation-grid">
+                <div class="prep-card">
+                    <h3>通信環境</h3>
+                    <p>安定したネット回線・ヘッドセット推奨。</p>
+                </div>
+                <div class="prep-card">
+                    <h3>アカウント</h3>
+                    <p>GitHub／Vercelのアカウント作成。</p>
+                </div>
+                <div class="prep-card">
+                    <h3>エディタ</h3>
+                    <p>CursorなどLLM対応IDEのインストール。</p>
+                </div>
+                <div class="prep-card">
+                    <h3>テーマ案</h3>
+                    <p>当日すぐ作れるように題材を1つ決めておく。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 開催スケジュール -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <h2>開催スケジュール</h2>
+            <div class="schedule-cards">
+                <div class="schedule-card">
+                    <h3>平日夜コース（19:00–22:00）</h3>
+                    <p>オンライン開催</p>
+                    <a href="#form" class="btn-schedule">この日程で申込</a>
+                </div>
+                <div class="schedule-card">
+                    <h3>土曜午前コース（9:00–12:00）</h3>
+                    <p>オンライン開催</p>
+                    <a href="#form" class="btn-schedule">この日程で申込</a>
+                </div>
+                <div class="schedule-card">
+                    <h3>法人向けカスタム（応相談）</h3>
+                    <p>日程・内容をカスタム</p>
+                    <a href="#form" class="btn-schedule">この日程で申込</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 講師紹介 -->
+    <section class="instructor" id="instructor">
+        <div class="container">
+            <div class="instructor-content">
+                <div class="instructor-image">
+                    <div class="instructor-photo"></div>
+                </div>
+                <div class="instructor-text">
+                    <h2>講師：山田 智也（やまだ ともや）</h2>
+                    <p>プロダクトマネージャー／AIプロトタイピング講師。生成AIを活用したUX検証とLP制作の内製化支援を行う。これまで50件以上のプロトタイプを短期間で公開・検証。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 受講規約 -->
+    <section class="terms" id="terms">
+        <div class="container">
+            <h2>受講規約（要点のみ）</h2>
+            <p>個人利用の範囲で教材の改変・再利用可。商用利用はクレジット表記「Built with Vibe Coding」を推奨。録画の二次配布は不可。キャンセルは開催48時間前まで全額返金、それ以降は50%のキャンセル料が発生します。</p>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#terms">特定商取引法に基づく表記</a>
+                    <a href="#privacy">プライバシーポリシー</a>
+                    <a href="#contact">お問い合わせ</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">X</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>© Vibe Coding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
